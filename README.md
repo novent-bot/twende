@@ -1,4 +1,3 @@
-# twende
 # TWENDE
 
 **Conectar. Partilhar. Descobrir.**
