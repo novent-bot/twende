@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Bases de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Dados privados
+.env
+.env.*
+!.env.example
+
+# Expo e React Native
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

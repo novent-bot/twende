@@ -1,0 +1,3 @@
+import { Text, View, StyleSheet } from 'react-native';import Screen from '../../components/Screen';
+export default function Explore(){return <Screen style={s.page}><Text style={s.title}>Explorar</Text><Text style={s.sub}>Descobre pessoas, temas e comunidades.</Text><View style={s.card}><Text style={s.cardTitle}>Em desenvolvimento</Text><Text style={s.sub}>A pesquisa e as recomendações serão ligadas ao serviço de descoberta.</Text></View></Screen>}
+const s=StyleSheet.create({page:{padding:22},title:{fontSize:28,fontWeight:'700',color:'#202620'},sub:{fontSize:15,color:'#858B86',marginTop:8},card:{backgroundColor:'white',borderRadius:14,padding:18,marginTop:24,borderColor:'#E8ECE8',borderWidth:1},cardTitle:{fontWeight:'700',fontSize:17,color:'#78947F'}});
